@@ -13,15 +13,6 @@
       "email": "E-Mail",
       "username": "Benutzername",
       "password": "Passwort",
-      "signupSubtitle": "Geben Sie Ihre Daten ein, um zu beginnen",
-      "dont-have-account": "Noch kein Konto?",
-      "forgot-password": "Passwort vergessen?",
-      "sign-up": "Konto erstellen",
-      "contact": "Kontaktnummer",
-      "confirmPassword": "Passwort bestätigen",
-      "alreadyHaveAnAccount": "Haben Sie bereits ein Konto?",
-      "continueWithGoogle": "Mit Google fortfahren",
-      "rememberMe": "Angemeldet bleiben",
       "or": "oder fortfahren mit"
     },
     "FORGOT_PASSWORD": {
